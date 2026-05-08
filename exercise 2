@@ -1,0 +1,58 @@
+Operating System Feature Hunt – Completed Report
+1. Process Management
+
+Using Task Manager, I identified the following five running processes on my system:
+
+Brave Browser
+Microsoft Edge
+Notepad.exe
+Settings
+Windows Explorer
+
+The process using the most CPU was Brave Browser. This is normal because browsers usually run multiple background processes, tabs, and extensions, which increases their CPU usage.
+
+2. Memory Management
+
+From the memory section of Task Manager:
+
+Total system RAM: 32 GB
+Current memory usage: about 61%
+Application using the most memory: Brave Browser (around 3.7 GB)
+Free/available memory: roughly 39%
+
+Browsers often use large amounts of RAM because each tab and extension runs as a separate process.
+
+3. File System Management
+
+I went to my Documents folder and created a new folder called OS_Lab_Test.
+The folder’s creation date is:
+
+Thursday, May 7, 2026 – 7:52:53 PM
+
+4. Device Management
+
+In Device Manager, I identified three different types of hardware devices:
+
+Network adapters
+Display adapters
+Keyboards and pointing devices
+
+One example of an installed device driver is the Realtek 8852BE Wireless LAN driver, shown under the Network Adapters section.
+
+5. Security Features
+
+Windows Defender is running properly on my system. It performs periodic scans and does not show any issues.
+Automatic updates are enabled, and recent security scans are visible in the security dashboard.
+
+Challenge Questions
+1. Which process is using the most resources and why?
+
+Brave Browser is using the most resources. This is because web browsers run many background tasks, including tabs, video decoding, scripts, and extensions, which require more CPU and memory compared to simple applications.
+
+2. What would happen if the operating system did not manage memory automatically?
+
+Without automatic memory management, applications would interfere with each other’s memory, causing system instability or crashes. RAM would not be freed properly, programs could overwrite each other’s data, and the user would have to manually allocate and free memory, which is not practical. The system would become unreliable very quickly.
+
+3. How does the operating system protect the system from security threats?
+
+The OS protects the system through tools like Windows Defender, real-time malware scanning, the built-in firewall, automatic updates, SmartScreen filtering, and scheduled security scans. These features identify and block harmful files, detect suspicious activity, and keep the system up to date with the latest security patches.
